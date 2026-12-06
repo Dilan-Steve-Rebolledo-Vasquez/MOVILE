@@ -1,24 +1,24 @@
 {
   "CC-004": {
-    "occurrences": 151,
+    "occurrences": 201,
     "confidence": 1,
     "mastered_explicitly": false,
     "first_seen": "2026-11-06T12:45:02.116Z",
-    "last_seen": "2026-11-06T17:03:51.928Z"
+    "last_seen": "2026-12-06T03:56:36.707Z"
   },
   "CSS-002": {
-    "occurrences": 404,
+    "occurrences": 432,
     "confidence": 1,
     "mastered_explicitly": false,
     "first_seen": "2026-11-06T16:07:28.178Z",
-    "last_seen": "2026-11-06T16:58:44.926Z"
+    "last_seen": "2026-11-06T17:10:37.953Z"
   },
   "SEC-004": {
-    "occurrences": 32,
+    "occurrences": 60,
     "confidence": 1,
     "mastered_explicitly": false,
     "first_seen": "2026-11-06T16:07:38.866Z",
-    "last_seen": "2026-11-06T16:56:25.263Z"
+    "last_seen": "2026-12-06T02:05:37.733Z"
   },
   "ASYNC-001": {
     "occurrences": 3,
@@ -33,5 +33,12 @@
     "mastered_explicitly": false,
     "first_seen": "2026-11-06T16:12:15.067Z",
     "last_seen": "2026-11-06T16:12:15.068Z"
+  },
+  "CC-001": {
+    "occurrences": 3,
+    "confidence": 1,
+    "mastered_explicitly": false,
+    "first_seen": "2026-12-06T03:56:36.717Z",
+    "last_seen": "2026-12-06T03:56:36.719Z"
   }
 }
